@@ -1,0 +1,15 @@
+exposures:
+  - name: jaffle_shop_executive_dashboard
+    label: Jaffle Shop Executive Dashboard
+    type: dashboard
+    maturity: medium
+    url: https://example.invalid/jaffle-shop-e2e
+    description: >
+      Test dashboard exposure for the Context Gateway e2e. Depends on the
+      customers and orders marts.
+    depends_on:
+      - ref('customers')
+      - ref('orders')
+    owner:
+      name: CG e2e
+      email: alsoalter@mail.grokbot.com

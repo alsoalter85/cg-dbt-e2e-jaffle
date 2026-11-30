@@ -1,0 +1,15 @@
+version: 2
+
+seeds:
+  - name: payment_methods
+    description: Lookup of payment methods used in the Jaffle Shop (small seed for MCP get_seed_details).
+    config:
+      schema: raw
+    columns:
+      - name: payment_method
+        description: Payment method code
+        data_tests:
+          - not_null
+          - unique
+      - name: description
+        description: Human-readable payment method label

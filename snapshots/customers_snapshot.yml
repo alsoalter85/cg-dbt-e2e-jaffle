@@ -1,0 +1,10 @@
+snapshots:
+  - name: customers_snapshot
+    description: >
+      Type-2 snapshot of Jaffle Shop customers, used so MCP get_snapshot_details
+      and get_node_details (snapshot) have a real snapshot after dbt build.
+    columns:
+      - name: customer_id
+        description: Customer unique id
+        data_tests:
+          - not_null

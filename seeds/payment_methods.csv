@@ -1,0 +1,5 @@
+payment_method,description
+credit_card,Credit or debit card
+coupon,Promotional coupon
+bank_transfer,Bank transfer
+gift_card,Gift card
