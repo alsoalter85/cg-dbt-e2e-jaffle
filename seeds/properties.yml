@@ -8,7 +8,7 @@ seeds:
     columns:
       - name: payment_method
         description: Payment method code
-        data_tests:
+        tests:
           - not_null
           - unique
       - name: description

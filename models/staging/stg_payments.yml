@@ -7,16 +7,15 @@ models:
     columns:
       - name: payment_id
         description: Unique payment id
-        data_tests:
+        tests:
           - not_null
           - unique
       - name: payment_order_id
         description: Classic integer order id (does not join to ecom.raw_orders)
       - name: payment_method
         description: One of credit_card, coupon, bank_transfer, gift_card
-        data_tests:
+        tests:
           - accepted_values:
-              arguments:
-                values: ["credit_card", "coupon", "bank_transfer", "gift_card"]
+              values: ["credit_card", "coupon", "bank_transfer", "gift_card"]
       - name: amount_usd
         description: Payment amount in dollars, converted from cents
